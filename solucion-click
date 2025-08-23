@@ -1,0 +1,4 @@
+boton.addEventListener("click", function(event) {
+  event.stopPropagation(); // evita que el click se propague al div
+  alert("Click en el botón");
+});
